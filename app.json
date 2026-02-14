@@ -1,0 +1,32 @@
+{
+  "id": "e75db2c4-925b-4e28-b872-93c081b73dfa",
+  "name": "IplusD",
+  "publisher": "IPC",
+  "version": "1.0.0.0",
+  "brief": "I+D",
+  "description": "I+D application",
+  "privacyStatement": "https://www.ayesa365.com/politica-de-privacidad-y-aviso-legal/",
+  "EULA": "https://www.ayesa365.com/",
+  "help": "https://www.ayesa365.com/",
+  "url": "https://www.ayesa365.com/",
+  "logo": "images/ayesa.jpg",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "27.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "16.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
